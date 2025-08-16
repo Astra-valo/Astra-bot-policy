@@ -1,0 +1,196 @@
+.condition-list {
+    list-style: disc;
+    margin-left: 1.5em;
+    font-size: 1em;
+    color: #222;
+}
+.option-list {
+    list-style: disc;
+    margin-left: 1.5em;
+    font-size: 0.97em;
+    color: #222;
+}
+/* コマンドナビゲーション */
+.command-nav {
+    display: block;
+    list-style: disc inside;
+    padding-left: 1.5em;
+    margin: 0 0 2em 0;
+    max-width: 400px;
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+}
+.command-nav li {
+    margin: 0.5em 0;
+    font-size: 1.15em;
+    color: #222;
+    text-align: left;
+    font-family: 'Segoe UI', 'Meiryo', sans-serif;
+}
+.command-nav a {
+    display: inline-block;
+    padding: 0.5em 1em;
+    background: #e3eaf6;           /* 淡いブルー */
+    border-radius: 6px;
+    color: #3578e5;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 1px 4px #b0c4de22;
+}
+.command-nav a:hover {
+    background: #cfd8e3;
+    color: #1a355e;
+}
+
+/* コマンドカード（カード型UI） */
+.command-card {
+    background: #e0e3e8;           /* 明るいグレー */
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #000a;
+    padding: 1.5em 1.5em 1em 1.5em;
+    max-width: 900px;
+    margin: 0 auto 1.5em auto;
+    color: #222;
+}
+.command-card.active,
+.command-card:hover {
+    outline: 3px solid #4f8cff;
+    box-shadow: 0 0 0 6px #4f8cff33;
+    z-index: 10;
+    position: relative;
+    transition: outline 0.2s, box-shadow 0.2s;
+}
+body {
+    background: #fff;
+    color: #222;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header, footer {
+    background: #e3eaf6;
+    padding: 1.2em 2em;
+    text-align: center;
+    box-shadow: 0 2px 8px #b0c4de33;
+}
+main {
+    max-width: 900px;
+    margin: 2em auto;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 24px #b0c4de33;
+    padding: 2.5em 2em;
+}
+h1, h2, h3 {
+    color: #1a355e;
+}
+section {
+    margin-bottom: 2em;
+}
+.button {
+    background: linear-gradient(90deg, #4f8cff 0%, #6ad1ff 100%);
+    color: #fff;
+    border: none;
+    padding: 0.8em 2em;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 1em;
+    font-weight: bold;
+    box-shadow: 0 2px 8px #b0c4de33;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+.button:disabled {
+    background: #cfd8e3;
+    color: #8ca0b3;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+.checks {
+    margin: 1em 0;
+    color: #4f5b6b;
+    font-size: 1.25em;
+}
+.checks input[type="checkbox"] {
+    width: 1.3em;
+    height: 1.3em;
+    vertical-align: middle;
+    accent-color: #3578e5;
+    margin-right: 0.4em;
+}
+.link-area {
+    margin: 1em 0;
+    text-align: center;
+}
+footer {
+    font-size: 0.95em;
+    color: #4f5b6b;
+    border-top: 1px solid #cfd8e3;
+    background: #e3eaf6;
+}
+a {
+    color: #3578e5;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+a:hover {
+    color: #1a355e;
+}
+.command-list {
+    display: block;
+    margin-bottom: 2em;
+}
+.command-card h3 {
+    margin-top: 0;
+    color: #3578e5;
+    font-size: 1.2em;
+}
+.command-card p {
+    margin: 0.5em 0 0.2em 0;
+    font-size: 1em;
+}
+.command-card b {
+    color: #3578e5;
+}
+.command-card.active,
+.command-card:hover {
+    outline: 3px solid #4f8cff;
+    box-shadow: 0 0 0 6px #4f8cff33;
+    z-index: 10;
+    position: relative;
+    transition: outline 0.2s, box-shadow 0.2s;
+}
+.command-nav {
+    display: block;
+    list-style: disc inside;
+    padding-left: 1.5em;
+    margin: 0 0 2em 0;
+    max-width: 400px;
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+}
+.command-nav li {
+    margin: 0.5em 0;
+    font-size: 1.15em;
+    color: #222;
+    text-align: left;
+    font-family: 'Segoe UI', 'Meiryo', sans-serif;
+}
+.command-nav a {
+    display: inline-block;
+    padding: 0.5em 1em;
+    background: #e3eaf6;           /* 淡いブルー */
+    border-radius: 6px;
+    color: #3578e5;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 1px 4px #b0c4de22;
+}
+.command-nav a:hover {
+    background: #cfd8e3;
+    color: #1a355e;
+}

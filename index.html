@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Astra - アストラ - の使い方</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Astra - アストラ - の使い方</h1>
+        <nav>
+            <a href="terms.html">利用規約</a> |
+            <a href="privacy.html">プライバシーポリシー</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Botの概要</h2>
+            <p>
+                このBotはVALORANTのチーム分けやランク管理など、様々な機能を提供します。<br>
+                以下はコマンドの利用に関して<br>
+                ・スラッシュコマンド( / )に対応しています。<br>
+                ・コマンドに応じてVCチャンネル情報とユーザー情報を取得します。<br>
+                ・複数のサーバーで使用することが可能です。
+
+            </p>
+        </section>
+        <section>
+            <h2>使用できるコマンド一覧</h2>
+            <p>現在実装が完了しているコマンドは以下の通りになります。</p>
+            <ul class="command-nav">
+                <li><a href="#team" class="cmd-link">/valo team</a></li>
+                <li><a href="#exclude-team" class="cmd-link">/valo exclude team</a></li>
+                <li><a href="#rank" class="cmd-link">/valo rank</a></li>
+                <li><a href="#list" class="cmd-link">/valo list</a></li>
+                <li><a href="#map" class="cmd-link">/valo map</a></li>
+                <li><a href="#bo3" class="cmd-link">/valo bo3</a></li>
+                <li><a href="#send-dm" class="cmd-link">/valo send dm</a></li>
+            </ul>
+            <p>※今後もアップデートで随時機能は追加されます。</p>
+        </section>
+        <section>
+            <h2>各コマンドの機能と実行条件</h2>
+            <div class="command-list">
+                <div class="command-card" id="team">
+                    <h3>/valo team</h3>
+                    <p>登録ランクに応じたVALORANTのチーム分けを行います。</p>
+                        <p><b>選択 : </b>チーム分けの基準とするランクを選択できます。</p>
+                    <ul class="option-list">
+                        <li><b>max : </b>登録されている最高ランク</li>
+                        <li><b>now : </b>登録されている現在ランク</li>
+                        <li><b>random : </b>ランダム</li>
+                    </ul>
+                    <div class="result-area"></div>
+
+                </div>
+                <div class="command-card" id="exclude-team">
+                    <h3>/valo exclude team</h3>
+                    <p>VC内メンバーを除外してからチーム分けを行います。</p>
+                        <p><b>選択 : </b> チーム分けの基準とするランクを選択できます。</p>
+                    <ul class="option-list">
+                        <li><b>max : </b> 登録されている最高ランク</li>
+                        <li><b>now : </b> 登録されている現在ランク</li>
+                        <li><b>random : </b> ランダム</li>
+                    </ul>
+                    <div class="result-area"></div>
+
+                </div>
+                <div class="command-card" id="rank">
+                    <h3>/valo rank</h3>
+                    <p>VALORANTのランク情報を登録・更新・削除します。</p>
+
+                </div>
+                <div class="command-card" id="list">
+                    <h3>/valo list</h3>
+                    <p>VC内にいるユーザーのランクを一覧表示します。</p>
+                        <p><b>選択 : </b> 一覧表示する基準のランクを選択できます。</p>
+                    <ul class="option-list">
+                        <li><b>max : </b> 登録されている最高ランク</li>
+                        <li><b>now : </b> 登録されている現在ランク</li>
+                    </ul>
+                    <div class="result-area"></div>
+
+                </div>
+                <div class="command-card" id="map">
+                    <h3>/valo map</h3>
+                    <p>VALORANTのマップ抽選が可能です。</p>
+                    <p><b>選択 : </b> 抽選に使用するマッププールを選択できます。</p>
+                    <ul class="option-list">
+                        <li><b>competitive : </b> 現在のコンペティブマップから抽選</li>
+                        <li><b>random : </b> 全てのマップからランダムに抽選</li>
+                        <li><b>exclude : </b> 特定のマップを除外した状態で抽選</li>
+                    </ul>
+                    <div class="result-area"></div>
+
+                </div>
+                <div class="command-card" id="bo3">
+                    <h3>/valo bo3</h3>
+                    <p>Bo3形式のマップ選択が可能です。</p>
+                    <p><b>選択 : </b> Bo3に使用するマッププールを選択できます。</p>
+                    <ul class="option-list">
+                        <li><b>competitive : </b> 現在のコンペティブマップを使用</li>
+                        <li><b>random : </b> 全てのマップから7マップをランダムに使用</li>
+                        <li><b>selfpick : </b> 全てのマップから選んだ7マップを使用</li>
+                    </ul>
+                    <div class="result-area"></div>
+
+                </div>
+                <div class="command-card" id="send-dm">
+                    <h3>/valo send dm</h3>
+                    <p>VC内にいるランク未登録ユーザーに対してDMを送信します。</p>
+
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2>Bot招待</h2>
+            <form id="inviteForm" onsubmit="return false;">
+                <div class="checks">
+                    <label><input type="checkbox" id="agreeTerms"> <a href="terms.html" target="_blank">利用規約</a>に同意する</label><br>
+                    <label><input type="checkbox" id="agreePrivacy"> <a href="privacy.html" target="_blank">プライバシーポリシー</a>に同意する</label>
+                </div>
+                <div class="link-area">
+                </div>
+                <div style="text-align:center;">
+                    <button class="button" id="inviteBtn" disabled onclick="window.open('https://discord.com/oauth2/authorize?client_id=1382624399860961280', '_blank')">Astraを招待する</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        最終更新日: 2025年8月16日
+    </footer>
+    <script>
+    // コマンド一覧ナビのスムーススクロール＆中央表示＆強調
+    document.querySelectorAll('.cmd-link').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if(target) {
+                // すべてのカードの強調を外す
+                document.querySelectorAll('.command-card').forEach(card => card.classList.remove('active'));
+                // 選択カードを強調
+                target.classList.add('active');
+                // 画面中央にスクロール
+                const rect = target.getBoundingClientRect();
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                const targetY = rect.top + scrollTop - (window.innerHeight/2) + (rect.height/2);
+                window.scrollTo({top: targetY, behavior:'smooth'});
+            }
+        });
+    });
+    // チェックボックス有効化
+    const terms = document.getElementById('agreeTerms');
+    const privacy = document.getElementById('agreePrivacy');
+    const btn = document.getElementById('inviteBtn');
+    function checkEnable() {
+        btn.disabled = !(terms.checked && privacy.checked);
+    }
+    terms.addEventListener('change', checkEnable);
+    privacy.addEventListener('change', checkEnable);
+    </script>
+</body>
+</html>
